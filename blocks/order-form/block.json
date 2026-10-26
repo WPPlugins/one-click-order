@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "one-click-order/order-form",
+	"version": "2.0.0",
+	"title": "Quick Order Form",
+	"category": "woocommerce",
+	"icon": "feedback",
+	"description": "The One Click Order form for a product, shown right on the page. Great for landing pages.",
+	"keywords": [ "order form", "checkout", "one click", "landing page" ],
+	"textdomain": "one-click-order",
+	"attributes": {
+		"productId": { "type": "number", "default": 0 },
+		"productName": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide" ] },
+	"editorScript": "oneclickorder-blocks",
+	"style": "oneclickorder"
+}

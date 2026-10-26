@@ -1,82 +1,124 @@
 === One Click Order ===
 Contributors: pluginnest
-Tags: one click order, checkout customization, skip WooCommerce cart, single page checkout WooCommerce, WooCommerce checkout customization
-Requires at least: 5.5
-Tested up to: 6.8
-Requires PHP: 7.2
-Stable tag: 1.2
+Tags: buy now, cash on delivery, quick checkout, order form, direct checkout
+Requires at least: 6.5
+Tested up to: 7.1
+Requires PHP: 7.4
+Stable tag: 2.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-One Click Order simplifies your WooCommerce checkout with a single-page form, online/manual payments, receipt uploads, and WooCommerce sync.
+A Buy Now button that skips the cart. Shoppers fill one short form and a real WooCommerce order is created. Made for cash on delivery.
 
 == Description ==
 
-**One Click Order** is a lightweight plugin that replaces the lengthy checkout process with a single, customizable order form. Whether you're selling digital goods, services, or physical products, it helps you reduce abandoned carts and improve conversions.
+**One Click Order** adds a **Buy Now** button to your product pages. The shopper taps it, fills one short form in a popup and taps **Place order**. No cart, no long checkout. You get a normal WooCommerce order with the right shipping, tax and stock, and both of you get the usual WooCommerce emails.
 
-**Key Features:**
-* One-page order form with drag-and-drop receipt upload
-* Supports WooCommerce payment gateways and manual payment methods
-* Seamless integration with WooCommerce orders
-* Admin dashboard to view, confirm, or delete orders
-* Mobile-optimized and responsive
-* Use shortcodes or enable the button directly from plugin settings
+It is made for shops where most customers pay **cash on delivery** and where a short form sells more than a long checkout.
 
-Upgrade to the **Pro** version for features like:
-* Sticky Buy Now buttons
-* Advanced filters and search in admin
-* Visual analytics dashboard
-* Export orders to CSV/PDF
-* Enhanced color and layout customization
-* Priority support and frequent updates
+= What you get (free) =
+
+* **Buy Now button** on product pages, above or under "Add to cart", with your own text and a small trust note ("Cash on delivery available").
+* **Popup order form**, or the form shown right on the product page. Full screen on phones, with the order button always in reach.
+* **Works with every common product type**: simple, variable and grouped products. Size, color and other options are tap buttons; sold-out combinations are greyed out. Options chosen on the page carry into the form.
+* **Real WooCommerce orders**: shipping zones and methods (including free-shipping limits), taxes, stock, order emails and your order numbers all work like the normal checkout.
+* **Live total** with shipping, tax and "You save" on sale items, shown on the order button: "Place order · $48.69".
+* **Choose your fields**: show, hide, make required or rename any field. Full name or first + last name, one address box or street + apartment. Country and state lists come from your WooCommerce settings.
+* **Cash on delivery** with your own name and description, and the status new orders get (Processing, or On hold if you confirm by phone first).
+* **Thank-you page**: your own message and a "Chat with us on WhatsApp" button with the order number filled in.
+* **Spam protection**: hidden trap field, form check, double-click protection and a limit per visitor.
+* **Live preview in the settings**: see the button, the form and the thank-you page change as you type.
+* **Blocks and shortcodes** to put the button or the form anywhere: "Buy Now Button" and "Quick Order Form" blocks (pick the product by name), or `[one_click_order product="123"]` and `[one_click_order_form product="123"]`.
+* **Hide it per product** with one checkbox on the product screen.
+* Works without JavaScript, works with page caching, translation ready, right-to-left ready.
+* Compatible with WooCommerce order tables (HPOS) and the block cart and checkout.
+* Loads its small CSS and JS only on pages that show the button or form.
+
+= One Click Order Pro =
+
+The [Pro add-on](https://oneclickorderpro.com/) adds: online payments through your WooCommerce payment methods, bank transfer and mobile wallets (JazzCash, Easypaisa…) with **payment receipt upload**, an **orders screen** with one-tap confirm / cancel and **WhatsApp confirmation messages**, **unfinished orders** you can follow up, **CSV export and print / PDF**, a **sales dashboard**, **colors and button styles**, a **sticky Buy Now button**, buttons on shop pages, **fake order protection** and a coupon field.
 
 == Installation ==
 
-1. Upload the plugin folder to `/wp-content/plugins/one-click-order`
-2. Activate the plugin through the 'Plugins' screen in WordPress
-3. Go to **One Click Order > Settings** to customize
+1. Install and activate WooCommerce.
+2. In WordPress go to **Plugins → Add New**, search for "One Click Order", then install and activate it.
+3. Open **One Click Order** in the admin menu. The button is already on your product pages; change the text, fields and other options if you like.
 
 == Frequently Asked Questions ==
 
-= Will my orders be saved in WooCommerce? =
-Yes! All orders are synced with WooCommerce automatically.
+= Where do the orders go? =
 
-= Can customers upload payment proof? =
-Yes, they can drag and drop their receipt while submitting the order form.
+They are normal WooCommerce orders. Find them in **WooCommerce → Orders**. You and your customer get the normal WooCommerce emails.
 
-= Do I need to code anything? =
-No coding needed. The plugin is fully customizable via the admin panel.
+= Is shipping and tax added? =
+
+Yes. The plugin uses WooCommerce's own cart and checkout code, so your shipping zones, shipping methods, free-shipping limits and tax rates are used exactly like in the normal checkout.
+
+= Does it reduce stock? =
+
+Yes, like any WooCommerce order. Sold-out products and options cannot be ordered.
+
+= Can customers still use the cart? =
+
+Yes. "Add to cart" and your normal checkout keep working. Buy Now is an extra, faster way to order.
+
+= Does it work with variable products? =
+
+Yes. Shoppers pick the options on the product page or inside the form.
+
+= Can I use it on a landing page? =
+
+Yes. Use `[one_click_order product="123"]` for a button or `[one_click_order_form product="123"]` for the full form.
+
+= Does it work with page caching? =
+
+Yes. The form gets fresh security tokens when it opens.
+
+= I used version 1.x. What happens when I update? =
+
+Your settings move over automatically, old shortcodes and old Order Now links keep working, and the old order log that slowed sites down is removed (all orders are still in WooCommerce).
 
 == Screenshots ==
 
-1. One-page order form
-2. Admin panel to manage orders
-3. Sticky buy now button option
-4. Receipt upload feature
+1. Buy Now button on a product page, with a short trust note.
+2. The order form with payment choice, live shipping, tax and total.
+3. On a phone: size and color as tap buttons, and the order button always in reach.
+4. WooCommerce thank-you page with your message and a WhatsApp button.
+5. Settings with a live preview that updates as you type.
+6. Choose, rename and require the form fields.
+7. "Buy Now Button" and "Quick Order Form" blocks in the editor.
 
 == Changelog ==
+
+= 2.0.0 =
+* Rebuilt from scratch.
+* New: popup order form with live totals, or the form on the product page.
+* New: size and color as tap buttons, sold-out combinations greyed out, "You save" on sale items.
+* New: live preview in the settings, editor blocks, and a per-product on/off switch.
+* New: works with variable and grouped products, and options chosen on the page.
+* New: shipping zones, all shipping methods, free-shipping limits and taxes work exactly like checkout.
+* New: rename any field, country and state lists, order status choice, WhatsApp button with the order number.
+* New: spam protection, double-click protection, works without JavaScript and with page caching.
+* New: HPOS and block checkout compatibility, right-to-left support.
+* Fixed: sold-out, draft and private products could be ordered.
+* Fixed: prices on the thank-you page were rounded.
+* Fixed: customer details were put in the page address.
+* Fixed: the "order-now" page was overwritten on activation, and page titles were hidden.
+* Fixed: the plugin no longer loads files on every page or stores every order in one large setting.
+
+= 1.3 =
+* Bug fixes.
+
 = 1.2 =
-* Now It can work on all type of products
-* Minor code and security improvements
+* Works with all product types.
 
 = 1.1 =
-* Improved version management using a constant
-* Enhanced asset cache-busting via automatic versioning
-* Minor code and security improvements
+* Version and cache improvements.
 
 = 1.0 =
-* Initial release
+* First release.
 
 == Upgrade Notice ==
 
-= 1.2 =
-Now It can work on all type of products. Update recommended for all users.
-
-= 1.1 =
-Improved versioning, cache-busting, and minor fixes. Update recommended for all users.
-
-= 1.0 =
-First public release of One Click Order – WooCommerce simplified checkout.
-
-== Credits ==
-Developed by Plugin Nest – pluginnest1@gmail.com
+= 2.0.0 =
+A complete rebuild: new popup form, live totals, correct shipping and tax, many security fixes. Settings move over automatically.

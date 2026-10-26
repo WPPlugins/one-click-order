@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "one-click-order/buy-button",
+	"version": "2.0.0",
+	"title": "Buy Now Button",
+	"category": "woocommerce",
+	"icon": "cart",
+	"description": "A One Click Order Buy Now button for a product. Opens the quick order form.",
+	"keywords": [ "buy now", "order", "one click", "cash on delivery" ],
+	"textdomain": "one-click-order",
+	"attributes": {
+		"productId": { "type": "number", "default": 0 },
+		"productName": { "type": "string", "default": "" },
+		"text": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "oneclickorder-blocks",
+	"style": "oneclickorder"
+}
