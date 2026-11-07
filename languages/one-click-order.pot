@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: One Click Order 2.0.0\n"
+"Project-Id-Version: One Click Order 2.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/one-click-order\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-26T11:30:04+00:00\n"
+"POT-Creation-Date: 2026-11-07T16:50:03+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: one-click-order\n"
@@ -18,15 +18,14 @@ msgstr ""
 #: one-click-order.php
 #: includes/class-admin.php:46
 #: includes/class-admin.php:47
-#: includes/class-admin.php:231
+#: includes/class-admin.php:236
 #: includes/class-product-settings.php:39
 msgid "One Click Order"
 msgstr ""
 
 #. Plugin URI of the plugin
-#. Author URI of the plugin
 #: one-click-order.php
-msgid "https://oneclickorderpro.com/"
+msgid "https://oneclickorderpro.com/one-click-order/"
 msgstr ""
 
 #. Description of the plugin
@@ -39,8 +38,13 @@ msgstr ""
 msgid "Plugin Nest"
 msgstr ""
 
+#. Author URI of the plugin
+#: one-click-order.php
+msgid "https://oneclickorderpro.com/"
+msgstr ""
+
 #: includes/class-admin.php:56
-#: includes/class-admin.php:225
+#: includes/class-admin.php:230
 msgid "One Click Order settings"
 msgstr ""
 
@@ -51,585 +55,589 @@ msgid "Settings"
 msgstr ""
 
 #: includes/class-admin.php:74
-#: includes/class-admin.php:248
+#: includes/class-admin.php:253
 msgid "Get Pro"
 msgstr ""
 
-#: includes/class-admin.php:116
+#: includes/class-admin.php:117
 msgid "You have unsaved changes."
 msgstr ""
 
-#: includes/class-admin.php:128
-#: includes/class-admin.php:308
+#: includes/class-admin.php:129
+#: includes/class-admin.php:313
 msgid "Button"
 msgstr ""
 
-#: includes/class-admin.php:129
-#: includes/class-admin.php:309
+#: includes/class-admin.php:130
+#: includes/class-admin.php:314
 msgid "Form"
 msgstr ""
 
-#: includes/class-admin.php:130
-#: includes/class-admin.php:360
+#: includes/class-admin.php:131
+#: includes/class-admin.php:365
 #: templates/form.php:140
 msgid "Payment"
 msgstr ""
 
-#: includes/class-admin.php:131
+#: includes/class-admin.php:132
 msgid "After order"
 msgstr ""
 
-#: includes/class-admin.php:132
+#: includes/class-admin.php:133
 msgid "Protection"
 msgstr ""
 
-#: includes/class-admin.php:133
+#: includes/class-admin.php:134
 msgid "Help"
 msgstr ""
 
-#: includes/class-admin.php:136
-#: includes/class-admin.php:237
+#: includes/class-admin.php:137
+#: includes/class-admin.php:242
 msgid "Pro"
 msgstr ""
 
-#: includes/class-admin.php:152
+#: includes/class-admin.php:148
+msgid "More plugins"
+msgstr ""
+
+#: includes/class-admin.php:157
 msgid "Sorry, you are not allowed to change these settings."
 msgstr ""
 
 #. translators: %s: version number.
-#: includes/class-admin.php:235
+#: includes/class-admin.php:240
 #, php-format
 msgid "Version %s"
 msgstr ""
 
-#: includes/class-admin.php:245
+#: includes/class-admin.php:250
 msgid "Preview on a product"
 msgstr ""
 
-#: includes/class-admin.php:257
+#: includes/class-admin.php:262
 msgid "Settings saved."
 msgstr ""
 
-#: includes/class-admin.php:267
+#: includes/class-admin.php:272
 msgid "Settings sections"
 msgstr ""
 
-#: includes/class-admin.php:300
+#: includes/class-admin.php:305
 msgid "Save changes"
 msgstr ""
 
-#: includes/class-admin.php:304
-#: includes/class-admin.php:306
+#: includes/class-admin.php:309
+#: includes/class-admin.php:311
 msgid "Live preview"
 msgstr ""
 
-#: includes/class-admin.php:310
+#: includes/class-admin.php:315
 msgid "Thank you"
 msgstr ""
 
-#: includes/class-admin.php:316
+#: includes/class-admin.php:321
 msgid "Updates as you type. Save to put it live."
 msgstr ""
 
-#: includes/class-admin.php:356
+#: includes/class-admin.php:361
 msgid "Your product"
 msgstr ""
 
-#: includes/class-admin.php:357
+#: includes/class-admin.php:362
 msgid "Add to cart"
 msgstr ""
 
-#: includes/class-admin.php:358
+#: includes/class-admin.php:363
 #: templates/form.php:102
 #: templates/form.php:106
 msgid "Quantity"
 msgstr ""
 
-#: includes/class-admin.php:359
+#: includes/class-admin.php:364
 #: includes/class-form-renderer.php:199
 msgid "(optional)"
 msgstr ""
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:366
 #: includes/class-form-renderer.php:393
 msgid "Subtotal"
 msgstr ""
 
-#: includes/class-admin.php:362
+#: includes/class-admin.php:367
 #: includes/class-form-renderer.php:407
 msgid "Shipping"
 msgstr ""
 
-#: includes/class-admin.php:363
+#: includes/class-admin.php:368
 #: includes/class-form-renderer.php:423
 msgid "Total"
 msgstr ""
 
-#: includes/class-admin.php:364
+#: includes/class-admin.php:369
 #: templates/form.php:212
 msgid "Secure order"
 msgstr ""
 
-#: includes/class-admin.php:365
+#: includes/class-admin.php:370
 msgid "Online payment"
 msgstr ""
 
-#: includes/class-admin.php:366
+#: includes/class-admin.php:371
 msgid "Order received"
 msgstr ""
 
-#: includes/class-admin.php:367
+#: includes/class-admin.php:372
 #: includes/class-thankyou.php:122
 msgid "Chat with us on WhatsApp"
 msgstr ""
 
-#: includes/class-admin.php:368
+#: includes/class-admin.php:373
 msgid "Order number:"
 msgstr ""
 
-#: includes/class-admin.php:369
+#: includes/class-admin.php:374
 msgid "Order details"
 msgstr ""
 
-#: includes/class-admin.php:370
+#: includes/class-admin.php:375
 msgid "Coupon code"
 msgstr ""
 
-#: includes/class-admin.php:383
+#: includes/class-admin.php:388
 msgid "Buy Now button"
 msgstr ""
 
-#: includes/class-admin.php:383
+#: includes/class-admin.php:388
 msgid "The button shoppers tap to order without the cart."
 msgstr ""
 
-#: includes/class-admin.php:384
+#: includes/class-admin.php:389
 msgid "Show on product pages"
 msgstr ""
 
-#: includes/class-admin.php:384
+#: includes/class-admin.php:389
 msgid "Shown on products that can be bought: simple, variable and grouped products that are in stock."
 msgstr ""
 
-#: includes/class-admin.php:385
+#: includes/class-admin.php:390
 #: blocks/editor.js:87
 msgid "Button text"
 msgstr ""
 
-#: includes/class-admin.php:386
+#: includes/class-admin.php:391
 msgid "Small note under the button"
 msgstr ""
 
-#: includes/class-admin.php:386
+#: includes/class-admin.php:391
 msgid "A short line that builds trust, with a green tick."
 msgstr ""
 
-#: includes/class-admin.php:387
+#: includes/class-admin.php:392
 msgid "Note text"
 msgstr ""
 
-#: includes/class-admin.php:390
+#: includes/class-admin.php:395
 msgid "Open the order form"
 msgstr ""
 
-#: includes/class-admin.php:393
+#: includes/class-admin.php:398
 msgid "In a popup"
 msgstr ""
 
-#: includes/class-admin.php:393
+#: includes/class-admin.php:398
 msgid "Recommended. The form opens over the product page."
 msgstr ""
 
-#: includes/class-admin.php:394
+#: includes/class-admin.php:399
 msgid "On the product page"
 msgstr ""
 
-#: includes/class-admin.php:394
+#: includes/class-admin.php:399
 msgid "The form is always shown under the product, without a button."
 msgstr ""
 
-#: includes/class-admin.php:399
+#: includes/class-admin.php:404
 msgid "Button position"
 msgstr ""
 
-#: includes/class-admin.php:402
+#: includes/class-admin.php:407
 msgid "Under the \"Add to cart\" button"
 msgstr ""
 
-#: includes/class-admin.php:403
+#: includes/class-admin.php:408
 msgid "Above the \"Add to cart\" button"
 msgstr ""
 
-#: includes/class-admin.php:404
+#: includes/class-admin.php:409
 msgid "At the end of the product summary"
 msgstr ""
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:423
 msgid "Customer details"
 msgstr ""
 
-#: includes/class-admin.php:418
+#: includes/class-admin.php:423
 msgid "Ask only for what you need. Short forms get more orders."
 msgstr ""
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:424
 msgid "Heading"
 msgstr ""
 
-#: includes/class-admin.php:422
-#: includes/class-admin.php:517
+#: includes/class-admin.php:427
+#: includes/class-admin.php:522
 msgid "Name"
 msgstr ""
 
-#: includes/class-admin.php:425
+#: includes/class-admin.php:430
 msgid "One field"
 msgstr ""
 
-#: includes/class-admin.php:425
+#: includes/class-admin.php:430
 #: includes/class-fields.php:27
 msgid "Full name"
 msgstr ""
 
-#: includes/class-admin.php:426
-#: includes/class-admin.php:435
+#: includes/class-admin.php:431
+#: includes/class-admin.php:440
 msgid "Two fields"
 msgstr ""
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:431
 msgid "First name and last name"
 msgstr ""
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:436
 msgid "Address"
 msgstr ""
 
-#: includes/class-admin.php:434
+#: includes/class-admin.php:439
 msgid "One box"
 msgstr ""
 
-#: includes/class-admin.php:434
+#: includes/class-admin.php:439
 #: includes/class-fields.php:62
 msgid "Full address"
 msgstr ""
 
-#: includes/class-admin.php:435
+#: includes/class-admin.php:440
 msgid "Street and apartment"
 msgstr ""
 
-#: includes/class-admin.php:441
+#: includes/class-admin.php:446
 msgid "Bottom of the form"
 msgstr ""
 
-#: includes/class-admin.php:442
+#: includes/class-admin.php:447
 msgid "Note to customers"
 msgstr ""
 
-#: includes/class-admin.php:442
+#: includes/class-admin.php:447
 msgid "Optional. Shown above the total, e.g. \"We call every customer to confirm the order.\""
 msgstr ""
 
-#: includes/class-admin.php:443
+#: includes/class-admin.php:448
 msgid "Order button text"
 msgstr ""
 
-#: includes/class-admin.php:443
+#: includes/class-admin.php:448
 msgid "The order total is added after it, e.g. \"Place order · $25.00\"."
 msgstr ""
 
-#: includes/class-admin.php:457
+#: includes/class-admin.php:462
 msgid "Fields"
 msgstr ""
 
-#: includes/class-admin.php:462
+#: includes/class-admin.php:467
 msgid "Field"
 msgstr ""
 
-#: includes/class-admin.php:463
+#: includes/class-admin.php:468
 msgid "Show"
 msgstr ""
 
-#: includes/class-admin.php:464
+#: includes/class-admin.php:469
 msgid "Required"
 msgstr ""
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:470
 msgid "Label"
 msgstr ""
 
-#: includes/class-admin.php:489
+#: includes/class-admin.php:494
 msgid "(hidden: you sell to one country)"
 msgstr ""
 
 #. translators: %s: field name
-#: includes/class-admin.php:493
+#: includes/class-admin.php:498
 #, php-format
 msgid "Show %s"
 msgstr ""
 
 #. translators: %s: field name
-#: includes/class-admin.php:496
+#: includes/class-admin.php:501
 #, php-format
 msgid "%s is required"
 msgstr ""
 
 #. translators: %s: field name
-#: includes/class-admin.php:499
+#: includes/class-admin.php:504
 #, php-format
 msgid "Label for %s"
 msgstr ""
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:521
 #: includes/class-settings.php:144
 msgid "Cash on delivery"
 msgstr ""
 
-#: includes/class-admin.php:516
+#: includes/class-admin.php:521
 msgid "Customers pay when the order arrives."
 msgstr ""
 
-#: includes/class-admin.php:518
+#: includes/class-admin.php:523
 msgid "Short description"
 msgstr ""
 
-#: includes/class-admin.php:521
+#: includes/class-admin.php:526
 msgid "New orders"
 msgstr ""
 
-#: includes/class-admin.php:524
+#: includes/class-admin.php:529
 msgid "Status of new orders"
 msgstr ""
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:532
 msgid "Processing"
 msgstr ""
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:532
 msgid "Stock is reduced and the customer gets the \"order received\" email."
 msgstr ""
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:533
 msgid "On hold"
 msgstr ""
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:533
 msgid "For shops that confirm by phone first. Change it to Processing when confirmed."
 msgstr ""
 
-#: includes/class-admin.php:540
+#: includes/class-admin.php:545
 msgid "Thank-you page"
 msgstr ""
 
-#: includes/class-admin.php:540
+#: includes/class-admin.php:545
 msgid "Customers see WooCommerce's order page with these additions."
 msgstr ""
 
-#: includes/class-admin.php:541
+#: includes/class-admin.php:546
 msgid "Thank-you message"
 msgstr ""
 
-#: includes/class-admin.php:542
+#: includes/class-admin.php:547
 msgid "WhatsApp number"
 msgstr ""
 
-#: includes/class-admin.php:542
+#: includes/class-admin.php:547
 msgid "Optional. With country code, numbers only. Shows a \"Chat with us on WhatsApp\" button."
 msgstr ""
 
-#: includes/class-admin.php:543
+#: includes/class-admin.php:548
 msgid "WhatsApp message"
 msgstr ""
 
-#: includes/class-admin.php:543
+#: includes/class-admin.php:548
 msgid "You can use {order_number}, {total} and {name}."
 msgstr ""
 
-#: includes/class-admin.php:546
+#: includes/class-admin.php:551
 msgid "Emails"
 msgstr ""
 
-#: includes/class-admin.php:547
+#: includes/class-admin.php:552
 msgid "WooCommerce sends the order emails to you and your customer, the same as for normal checkout orders."
 msgstr ""
 
-#: includes/class-admin.php:547
+#: includes/class-admin.php:552
 msgid "Change email settings"
 msgstr ""
 
-#: includes/class-admin.php:557
+#: includes/class-admin.php:562
 msgid "Spam and fake orders"
 msgstr ""
 
-#: includes/class-admin.php:557
+#: includes/class-admin.php:562
 msgid "A hidden trap field and a form check stop most bots. These are always on."
 msgstr ""
 
-#: includes/class-admin.php:558
+#: includes/class-admin.php:563
 msgid "Orders per visitor per hour"
 msgstr ""
 
-#: includes/class-admin.php:558
+#: includes/class-admin.php:563
 msgid "Most orders one visitor can place in an hour. 0 means no limit. Shop managers are never limited."
 msgstr ""
 
-#: includes/class-admin.php:568
+#: includes/class-admin.php:573
 msgid "How it works"
 msgstr ""
 
-#: includes/class-admin.php:571
+#: includes/class-admin.php:576
 msgid "A Buy Now button appears on your product pages."
 msgstr ""
 
-#: includes/class-admin.php:572
+#: includes/class-admin.php:577
 msgid "The shopper taps it, fills the short form and taps \"Place order\"."
 msgstr ""
 
-#: includes/class-admin.php:574
+#: includes/class-admin.php:579
 msgid "A normal WooCommerce order is created with shipping and tax. Find it in WooCommerce → Orders."
 msgstr ""
 
-#: includes/class-admin.php:575
+#: includes/class-admin.php:580
 msgid "Open orders"
 msgstr ""
 
-#: includes/class-admin.php:581
+#: includes/class-admin.php:586
 msgid "Shortcodes"
 msgstr ""
 
-#: includes/class-admin.php:581
+#: includes/class-admin.php:586
 msgid "Use these to add the button or form anywhere, for example on a landing page."
 msgstr ""
 
-#: includes/class-admin.php:586
+#: includes/class-admin.php:591
 msgid "A Buy Now button for product 123."
 msgstr ""
 
-#: includes/class-admin.php:590
+#: includes/class-admin.php:595
 msgid "The same, with your own button text."
 msgstr ""
 
-#: includes/class-admin.php:594
+#: includes/class-admin.php:599
 msgid "The full order form on the page."
 msgstr ""
 
-#: includes/class-admin.php:597
+#: includes/class-admin.php:602
 msgid "Find a product's ID in Products → All Products: hover over the product name. On a product page you can leave product=\"…\" out."
 msgstr ""
 
-#: includes/class-admin.php:601
+#: includes/class-admin.php:606
 msgid "Need help?"
 msgstr ""
 
 #. translators: %s: support email link.
-#: includes/class-admin.php:605
+#: includes/class-admin.php:610
 #, php-format
 msgid "Email us at %s and we will reply as soon as we can."
 msgstr ""
 
-#: includes/class-admin.php:608
+#: includes/class-admin.php:613
 msgid "Like the plugin? Please leave a review."
 msgstr ""
 
-#: includes/class-admin.php:611
+#: includes/class-admin.php:616
 msgid "When deleting the plugin"
 msgstr ""
 
-#: includes/class-admin.php:612
+#: includes/class-admin.php:617
 msgid "Remove settings"
 msgstr ""
 
-#: includes/class-admin.php:612
+#: includes/class-admin.php:617
 msgid "Delete One Click Order settings when the plugin is deleted. Your orders always stay in WooCommerce."
 msgstr ""
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:639
 msgid "Online and wallet payments"
 msgstr ""
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:639
 msgid "Card and PayPal through your WooCommerce payment methods, plus bank transfer, JazzCash, Easypaisa or any wallet with your account details."
 msgstr ""
 
-#: includes/class-admin.php:625
+#: includes/class-admin.php:640
 msgid "Payment receipt upload"
 msgstr ""
 
-#: includes/class-admin.php:625
+#: includes/class-admin.php:640
 msgid "Customers attach a photo of their transfer receipt. You see it next to the order."
 msgstr ""
 
-#: includes/class-admin.php:626
+#: includes/class-admin.php:641
 msgid "Orders screen"
 msgstr ""
 
-#: includes/class-admin.php:626
+#: includes/class-admin.php:641
 msgid "All One Click orders in one place: filter by status and date, search, confirm or cancel in one tap, call or WhatsApp the customer."
 msgstr ""
 
-#: includes/class-admin.php:627
+#: includes/class-admin.php:642
 msgid "Export"
 msgstr ""
 
-#: includes/class-admin.php:627
+#: includes/class-admin.php:642
 msgid "Download orders as a CSV file or print them / save as PDF."
 msgstr ""
 
-#: includes/class-admin.php:628
+#: includes/class-admin.php:643
 msgid "Sales dashboard"
 msgstr ""
 
-#: includes/class-admin.php:628
+#: includes/class-admin.php:643
 msgid "Orders, revenue, cancel rate, best products and how many button taps become orders."
 msgstr ""
 
-#: includes/class-admin.php:629
+#: includes/class-admin.php:644
 msgid "Your colors and style"
 msgstr ""
 
-#: includes/class-admin.php:629
+#: includes/class-admin.php:644
 msgid "Button and form colors, corner style and a soft attention animation."
 msgstr ""
 
-#: includes/class-admin.php:630
+#: includes/class-admin.php:645
 msgid "Sticky Buy Now button"
 msgstr ""
 
-#: includes/class-admin.php:630
+#: includes/class-admin.php:645
 msgid "Stays on screen while shoppers scroll, at the bottom or in a corner."
 msgstr ""
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:646
 msgid "Buttons on shop pages"
 msgstr ""
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:646
 msgid "Order straight from the shop and category pages."
 msgstr ""
 
-#: includes/class-admin.php:632
+#: includes/class-admin.php:647
 msgid "Fake order protection"
 msgstr ""
 
-#: includes/class-admin.php:632
+#: includes/class-admin.php:647
 msgid "Limit orders from the same phone number and block numbers, emails or IP addresses."
 msgstr ""
 
-#: includes/class-admin.php:633
+#: includes/class-admin.php:648
 msgid "Coupon field"
 msgstr ""
 
-#: includes/class-admin.php:633
+#: includes/class-admin.php:648
 msgid "Let customers use your WooCommerce coupons in the form."
 msgstr ""
 
-#: includes/class-admin.php:638
+#: includes/class-admin.php:653
 msgid "One Click Order Pro"
 msgstr ""
 
-#: includes/class-admin.php:639
+#: includes/class-admin.php:654
 msgid "Everything in the free plugin, plus tools to take payments and manage orders faster."
 msgstr ""
 
-#: includes/class-admin.php:649
+#: includes/class-admin.php:664
 msgid "Get One Click Order Pro"
 msgstr ""
 
@@ -779,6 +787,79 @@ msgstr ""
 msgid "Order form"
 msgstr ""
 
+#: includes/class-more-plugins.php:34
+msgid "Sticky add to cart bar"
+msgstr ""
+
+#: includes/class-more-plugins.php:35
+msgid "Keeps the Add to cart button on screen while shoppers scroll down a product page."
+msgstr ""
+
+#: includes/class-more-plugins.php:40
+msgid "Buy Now button and quick order form"
+msgstr ""
+
+#: includes/class-more-plugins.php:41
+msgid "Shoppers skip the cart and checkout: one short form, and you get a normal WooCommerce order. Made for cash on delivery."
+msgstr ""
+
+#: includes/class-more-plugins.php:74
+msgid "More plugins from Plugin Nest"
+msgstr ""
+
+#: includes/class-more-plugins.php:75
+msgid "From the makers of One Click Order. Free on WordPress.org, and each one adds one useful thing to your shop."
+msgstr ""
+
+#: includes/class-more-plugins.php:103
+msgid "Active"
+msgstr ""
+
+#: includes/class-more-plugins.php:104
+msgid "Open settings"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-more-plugins.php:121
+#, php-format
+msgid "Activate %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-more-plugins.php:121
+msgid "Activate"
+msgstr ""
+
+#: includes/class-more-plugins.php:123
+msgid "Installed"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-more-plugins.php:151
+#, php-format
+msgid "Install %s now"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-more-plugins.php:151
+msgid "Install now"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-more-plugins.php:153
+#, php-format
+msgid "More details about %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-more-plugins.php:153
+msgid "More details"
+msgstr ""
+
+#: includes/class-more-plugins.php:157
+msgid "See it on WordPress.org"
+msgstr ""
+
 #: includes/class-order-builder.php:129
 msgid "Sorry, we do not deliver to this address. Please check your address or contact us."
 msgstr ""
@@ -849,7 +930,7 @@ msgstr ""
 msgid "Please enter a valid postcode / ZIP."
 msgstr ""
 
-#: includes/class-plugin.php:116
+#: includes/class-plugin.php:117
 msgid "One Click Order needs WooCommerce. Please install and activate WooCommerce."
 msgstr ""
 

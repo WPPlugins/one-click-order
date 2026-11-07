@@ -245,7 +245,8 @@
 
 	/* Follow the open tab, unless the owner picked a view. */
 	function syncToTab() {
-		var tab = ( form.querySelector( '[data-oco-current-tab]' ) || {} ).value || 'button';
+		// On page load this script runs before admin.js has set the current tab, so also read the link's #tab.
+		var tab = ( form.querySelector( '[data-oco-current-tab]' ) || {} ).value || window.location.hash.replace( '#', '' ) || 'button';
 		var map = { button: 'page', form: 'form', payment: 'form', after: 'thanks' };
 		panel.hidden = ! ( tab in map ) && ! userPicked;
 		if ( tab in map && ! userPicked ) {

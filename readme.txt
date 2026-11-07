@@ -4,7 +4,7 @@ Tags: buy now, cash on delivery, quick checkout, order form, direct checkout
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,7 +36,7 @@ It is made for shops where most customers pay **cash on delivery** and where a s
 
 = One Click Order Pro =
 
-The [Pro add-on](https://oneclickorderpro.com/) adds: online payments through your WooCommerce payment methods, bank transfer and mobile wallets (JazzCash, Easypaisa…) with **payment receipt upload**, an **orders screen** with one-tap confirm / cancel and **WhatsApp confirmation messages**, **unfinished orders** you can follow up, **CSV export and print / PDF**, a **sales dashboard**, **colors and button styles**, a **sticky Buy Now button**, buttons on shop pages, **fake order protection** and a coupon field.
+The [Pro add-on](https://oneclickorderpro.com/one-click-order/) adds: online payments through your WooCommerce payment methods, bank transfer and mobile wallets (JazzCash, Easypaisa…) with **payment receipt upload**, an **orders screen** with one-tap confirm / cancel and **WhatsApp confirmation messages**, **unfinished orders** you can follow up, **CSV export and print / PDF**, a **sales dashboard**, **colors and button styles**, a **sticky Buy Now button**, buttons on shop pages, **fake order protection** and a coupon field.
 
 == Installation ==
 
@@ -90,6 +90,11 @@ Your settings move over automatically, old shortcodes and old Order Now links ke
 
 == Changelog ==
 
+= 2.0.1 =
+* New: a "More plugins" tab on the settings page with our other free plugins. Install them in one click with WordPress's own installer.
+* Fixed: a settings tab opened from a link showed the live preview even on tabs that do not use it.
+* Links to our website now open the One Click Order page.
+
 = 2.0.0 =
 * Rebuilt from scratch.
 * New: popup order form with live totals, or the form on the product page.
@@ -119,6 +124,9 @@ Your settings move over automatically, old shortcodes and old Order Now links ke
 * First release.
 
 == Upgrade Notice ==
+
+= 2.0.1 =
+Adds a More plugins tab and a small settings fix.
 
 = 2.0.0 =
 A complete rebuild: new popup form, live totals, correct shipping and tax, many security fixes. Settings move over automatically.

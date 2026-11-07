@@ -106,6 +106,7 @@ class Admin {
 		}
 		wp_enqueue_style( 'oneclickorder', ONECLICKORDER_URL . 'assets/css/frontend.css', array(), ONECLICKORDER_VERSION );
 		wp_enqueue_style( 'oneclickorder-admin', ONECLICKORDER_URL . 'assets/css/admin.css', array( 'oneclickorder' ), ONECLICKORDER_VERSION );
+		add_thickbox(); // "More details" on the More plugins tab opens WordPress's own plugin window.
 		if ( isset( $_GET['page'] ) && self::SLUG === $_GET['page'] ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Only picks which files load.
 			wp_enqueue_script( 'oneclickorder-admin-preview', ONECLICKORDER_URL . 'assets/js/admin-preview.js', array(), ONECLICKORDER_VERSION, array( 'in_footer' => true ) );
 			wp_add_inline_script( 'oneclickorder-admin-preview', 'window.oneclickorderPreview = ' . wp_json_encode( self::preview_data() ) . ';', 'before' );
@@ -141,7 +142,11 @@ class Admin {
 		 *
 		 * @param array $tabs ID => label.
 		 */
-		return apply_filters( 'oneclickorder_admin_tabs', $tabs );
+		$tabs = apply_filters( 'oneclickorder_admin_tabs', $tabs );
+
+		// Always last: our other free plugins.
+		$tabs['more'] = __( 'More plugins', 'one-click-order' );
+		return $tabs;
 	}
 
 	/**
@@ -611,6 +616,16 @@ class Admin {
 		self::card_start( __( 'When deleting the plugin', 'one-click-order' ) );
 		self::toggle( 'delete_data', __( 'Remove settings', 'one-click-order' ), $s['delete_data'], __( 'Delete One Click Order settings when the plugin is deleted. Your orders always stay in WooCommerce.', 'one-click-order' ) );
 		self::card_end();
+	}
+
+	/**
+	 * More plugins tab.
+	 *
+	 * @param array $s Settings.
+	 */
+	private static function tab_more( array $s ) {
+		unset( $s );
+		More_Plugins::render();
 	}
 
 	/**

@@ -85,6 +85,7 @@ final class Plugin {
 			'class-product-settings.php',
 			'class-blocks.php',
 			'class-admin.php',
+			'class-more-plugins.php',
 		);
 		foreach ( $files as $file ) {
 			require_once ONECLICKORDER_DIR . 'includes/' . $file;
@@ -153,7 +154,7 @@ final class Plugin {
 				'utm_medium'   => sanitize_key( $source ),
 				'utm_campaign' => 'free',
 			),
-			'https://oneclickorderpro.com/#compare'
+			'https://oneclickorderpro.com/one-click-order/#compare'
 		);
 	}
 }
