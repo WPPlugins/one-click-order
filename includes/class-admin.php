@@ -613,6 +613,8 @@ class Admin {
 		echo '</p><p class="oco-card__text"><a href="https://wordpress.org/support/plugin/one-click-order/reviews/#new-post" target="_blank" rel="noopener">' . esc_html__( 'Like the plugin? Please leave a review.', 'one-click-order' ) . '</a></p>';
 		self::card_end();
 
+		More_Plugins::hire_box();
+
 		self::card_start( __( 'When deleting the plugin', 'one-click-order' ) );
 		self::toggle( 'delete_data', __( 'Remove settings', 'one-click-order' ), $s['delete_data'], __( 'Delete One Click Order settings when the plugin is deleted. Your orders always stay in WooCommerce.', 'one-click-order' ) );
 		self::card_end();

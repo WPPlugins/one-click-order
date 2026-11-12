@@ -4,7 +4,7 @@ Tags: buy now, cash on delivery, quick checkout, order form, direct checkout
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.0.1
+Stable tag: 2.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -90,6 +90,9 @@ Your settings move over automatically, old shortcodes and old Order Now links ke
 
 == Changelog ==
 
+= 2.0.2 =
+* New: a small "Need a plugin like this?" box on the Help and More plugins tabs (a plain link to our website; nothing is sent).
+
 = 2.0.1 =
 * New: a "More plugins" tab on the settings page with our other free plugins. Install them in one click with WordPress's own installer.
 * Fixed: a settings tab opened from a link showed the live preview even on tabs that do not use it.
@@ -124,6 +127,9 @@ Your settings move over automatically, old shortcodes and old Order Now links ke
 * First release.
 
 == Upgrade Notice ==
+
+= 2.0.2 =
+A small update to the settings page.
 
 = 2.0.1 =
 Adds a More plugins tab and a small settings fix.

@@ -527,6 +527,43 @@ tr[hidden] {
 	}
 }
 
+/* Need a plugin like this? */
+
+.oco-hire {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px 24px;
+	padding-bottom: 20px;
+	border-color: #ddd3e8;
+	background: linear-gradient(135deg, #faf8fc, #f2eef7);
+}
+
+.oco-hire__body .oco-card__text {
+	margin: 0;
+}
+
+.oco-hire .oco-hire__button {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	border-color: var(--oco-a-brand);
+	color: var(--oco-a-brand);
+	font-weight: 600;
+}
+
+.oco-hire .oco-hire__button:hover,
+.oco-hire .oco-hire__button:focus {
+	border-color: var(--oco-a-brand);
+	background: var(--oco-a-brand);
+	color: #fff;
+}
+
+.oco-hire__icon {
+	flex: none;
+}
+
 /* Save bar */
 
 .oco-savebar {

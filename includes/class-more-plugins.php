@@ -23,6 +23,11 @@ final class More_Plugins {
 	const SELF = 'one-click-order';
 
 	/**
+	 * Our "hire us" page. "from" only says which plugin the link is in; nothing else is sent.
+	 */
+	const HIRE_URL = 'https://www.etechbyabbas.com/hire?from=one-click-order';
+
+	/**
 	 * Our free plugins on WordPress.org, newest first.
 	 *
 	 * @return array<string, array{name: string, what: string, line: string, settings: string}> Slug => details.
@@ -86,6 +91,26 @@ final class More_Plugins {
 					</li>
 				<?php endforeach; ?>
 			</ul>
+		</div>
+		<?php
+		self::hire_box();
+	}
+
+	/**
+	 * "Need a plugin like this?" box (Help and More plugins tabs only: our own settings page, a plain link).
+	 */
+	public static function hire_box() {
+		?>
+		<div class="oco-card oco-hire">
+			<div class="oco-hire__body">
+				<h2 class="oco-card__title"><?php esc_html_e( 'Need a plugin like this?', 'one-click-order' ); ?></h2>
+				<p class="oco-card__text"><?php esc_html_e( 'We build custom WordPress and WooCommerce plugins.', 'one-click-order' ); ?></p>
+			</div>
+			<a class="button oco-hire__button" href="<?php echo esc_url( self::HIRE_URL ); ?>" target="_blank" rel="noopener">
+				<?php esc_html_e( 'Get a free quote', 'one-click-order' ); ?>
+				<span class="screen-reader-text"><?php esc_html_e( '(opens in a new tab)', 'one-click-order' ); ?></span>
+				<svg class="oco-hire__icon" viewBox="0 0 20 20" width="14" height="14" aria-hidden="true" focusable="false"><path d="M11.5 3.5h5v5M16.5 3.5 9 11M14.5 11.5v4a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+			</a>
 		</div>
 		<?php
 	}
