@@ -34,6 +34,12 @@ final class More_Plugins {
 	 */
 	public static function plugins() {
 		return array(
+			'cartmeter'       => array(
+				'name'     => 'CartMeter',
+				'what'     => __( 'Shipping progress bar', 'one-click-order' ),
+				'line'     => __( 'Shows shoppers how much more to spend for free shipping. The bar fills up as they add products.', 'one-click-order' ),
+				'settings' => 'admin.php?page=cartmeter',
+			),
 			'cartpin'         => array(
 				'name'     => 'CartPin',
 				'what'     => __( 'Sticky add to cart bar', 'one-click-order' ),
