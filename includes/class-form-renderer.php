@@ -39,6 +39,27 @@ class Form_Renderer {
 	 * @return string HTML.
 	 */
 	public static function render( \WC_Product $product, array $args = array() ) {
+		return wc_get_template_html( 'form.php', self::template_args( $product, $args ), 'one-click-order/', ONECLICKORDER_DIR . 'templates/' );
+	}
+
+	/**
+	 * Prints the order form (same arguments as render()).
+	 *
+	 * @param \WC_Product $product Product.
+	 * @param array       $args    See render().
+	 */
+	public static function display( \WC_Product $product, array $args = array() ) {
+		wc_get_template( 'form.php', self::template_args( $product, $args ), 'one-click-order/', ONECLICKORDER_DIR . 'templates/' );
+	}
+
+	/**
+	 * Values the form template needs.
+	 *
+	 * @param \WC_Product $product Product.
+	 * @param array       $args    See render().
+	 * @return array
+	 */
+	private static function template_args( \WC_Product $product, array $args ) {
 		$args = wp_parse_args(
 			$args,
 			array(
@@ -86,29 +107,24 @@ class Form_Renderer {
 
 		++self::$count;
 
-		return wc_get_template_html(
-			'form.php',
-			array(
-				'product'    => $product,
-				'mode'       => $args['mode'],
-				'form_id'    => 'oco-form-' . self::$count,
-				'fields'     => $fields,
-				'values'     => $values,
-				'errors'     => $args['errors'] instanceof \WP_Error ? $args['errors'] : new \WP_Error(),
-				'qty'        => max( 1, (int) $args['qty'] ),
-				'attributes' => $attributes,
-				'group'      => $group,
-				'quote'      => $quote,
-				'methods'    => $methods,
-				'payment'    => $payment,
-				'action'     => $args['action'],
-				'token'      => Spam_Guard::make_token(),
-				'title'      => Settings::text( 'form_title' ),
-				'note'       => Settings::value( 'form_note', '' ),
-				'submit'     => Settings::text( 'submit_text' ),
-			),
-			'one-click-order/',
-			ONECLICKORDER_DIR . 'templates/'
+		return array(
+			'product'    => $product,
+			'mode'       => $args['mode'],
+			'form_id'    => 'oco-form-' . self::$count,
+			'fields'     => $fields,
+			'values'     => $values,
+			'errors'     => $args['errors'] instanceof \WP_Error ? $args['errors'] : new \WP_Error(),
+			'qty'        => max( 1, (int) $args['qty'] ),
+			'attributes' => $attributes,
+			'group'      => $group,
+			'quote'      => $quote,
+			'methods'    => $methods,
+			'payment'    => $payment,
+			'action'     => $args['action'],
+			'token'      => Spam_Guard::make_token(),
+			'title'      => Settings::text( 'form_title' ),
+			'note'       => Settings::value( 'form_note', '' ),
+			'submit'     => Settings::text( 'submit_text' ),
 		);
 	}
 
@@ -451,6 +467,89 @@ class Form_Renderer {
 		}
 		/* translators: 1: button text, e.g. "Place order", 2: order total. */
 		return sprintf( _x( '%1$s · %2$s', 'submit button with total', 'one-click-order' ), $submit, $quote['total_plain'] );
+	}
+
+	/**
+	 * HTML the form parts may contain, for wp_kses() at the echo: the post tags plus the form controls.
+	 *
+	 * @return array
+	 */
+	public static function allowed_html() {
+		$common = array(
+			'class'            => true,
+			'id'               => true,
+			'name'             => true,
+			'value'            => true,
+			'disabled'         => true,
+			'required'         => true,
+			'autocomplete'     => true,
+			'aria-label'       => true,
+			'aria-labelledby'  => true,
+			'aria-describedby' => true,
+			'aria-invalid'     => true,
+			'aria-required'    => true,
+			'data-*'           => true,
+		);
+		$tags   = array(
+			'input'    => array_merge(
+				$common,
+				array(
+					'type'        => true,
+					'checked'     => true,
+					'readonly'    => true,
+					'placeholder' => true,
+					'min'         => true,
+					'max'         => true,
+					'step'        => true,
+					'inputmode'   => true,
+					'maxlength'   => true,
+					'pattern'     => true,
+					'accept'      => true,
+				)
+			),
+			'select'   => array_merge( $common, array( 'multiple' => true ) ),
+			'option'   => array(
+				'value'    => true,
+				'selected' => true,
+				'disabled' => true,
+				'label'    => true,
+			),
+			'textarea' => array_merge(
+				$common,
+				array(
+					'rows'        => true,
+					'cols'        => true,
+					'placeholder' => true,
+					'maxlength'   => true,
+				)
+			),
+			'button'   => array_merge( $common, array( 'type' => true ) ),
+			'label'    => array(
+				'class' => true,
+				'id'    => true,
+				'for'   => true,
+			),
+			'fieldset' => array(
+				'class' => true,
+				'id'    => true,
+			),
+			'legend'   => array(
+				'class' => true,
+				'id'    => true,
+			),
+		);
+		$post   = wp_kses_allowed_html( 'post' );
+		foreach ( $tags as $tag => $attrs ) {
+			$post[ $tag ] = array_merge( isset( $post[ $tag ] ) ? $post[ $tag ] : array(), $attrs );
+		}
+		$extra = array(
+			'hidden' => true,
+			'data-*' => true,
+		);
+		foreach ( array( 'div', 'p', 'span' ) as $tag ) {
+			$post[ $tag ] = array_merge( isset( $post[ $tag ] ) ? $post[ $tag ] : array(), $extra );
+		}
+		return $post;
 	}
 
 	/**

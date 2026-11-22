@@ -90,8 +90,7 @@ class Frontend {
 		}
 		$done[ $product->get_id() ] = true;
 
-		// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in button().
-		echo self::button( $product, array( 'context' => 'product' ) );
+		echo wp_kses_post( self::button( $product, array( 'context' => 'product' ) ) );
 	}
 
 	/**
@@ -105,7 +104,8 @@ class Frontend {
 		self::enqueue();
 		$posted = Checkout_Form_Handler::posted_for( $product->get_id() );
 
-		$html = Form_Renderer::render(
+		echo '<div class="oco-inline" id="oco-inline">';
+		Form_Renderer::display(
 			$product,
 			array(
 				'mode'   => 'inline',
@@ -115,8 +115,7 @@ class Frontend {
 				'action' => get_permalink( $product->get_id() ) . '#oco-inline',
 			)
 		);
-		// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Form_Renderer escapes its output.
-		echo '<div class="oco-inline" id="oco-inline">' . $html . '</div>';
+		echo '</div>';
 	}
 
 	/**

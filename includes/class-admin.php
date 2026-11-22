@@ -158,8 +158,8 @@ class Admin {
 		}
 		check_admin_referer( 'oneclickorder_save' );
 
-		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Cleaned in Settings::sanitize().
-		$input = isset( $_POST['oneclickorder'] ) && is_array( $_POST['oneclickorder'] ) ? wp_unslash( $_POST['oneclickorder'] ) : array();
+		// Every setting is text, a number or a choice: clean it here (keeping line breaks), Settings::sanitize() checks each one again.
+		$input = isset( $_POST['oneclickorder'] ) && is_array( $_POST['oneclickorder'] ) ? map_deep( wp_unslash( $_POST['oneclickorder'] ), 'sanitize_textarea_field' ) : array();
 		Settings::save( $input );
 
 		/**
@@ -475,19 +475,19 @@ class Admin {
 						foreach ( $definitions as $key => $def ) :
 							$conf  = $s['fields'][ $key ];
 							$group = $def['group'];
-							$attrs = '';
+							$attrs = array();
 							if ( 'name_full' === $group ) {
-								$attrs = 'data-oco-show-when="name_layout=full"';
+								$attrs['data-oco-show-when'] = 'name_layout=full';
 							} elseif ( 'name_split' === $group ) {
-								$attrs = 'data-oco-show-when="name_layout=split"';
+								$attrs['data-oco-show-when'] = 'name_layout=split';
 							} elseif ( 'address_full' === $group ) {
-								$attrs = 'data-oco-show-when="address_layout=full"';
+								$attrs['data-oco-show-when'] = 'address_layout=full';
 							} elseif ( 'address_split' === $group ) {
-								$attrs = 'data-oco-show-when="address_layout=split"';
+								$attrs['data-oco-show-when'] = 'address_layout=split';
 							}
 							$base = 'oneclickorder[fields][' . $key . ']';
 							?>
-							<tr <?php echo $attrs; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Fixed strings above. ?>>
+							<tr<?php self::print_attrs( $attrs ); ?>>
 								<th scope="row">
 									<?php echo esc_html( $def['label'] ); ?>
 									<?php if ( 'country' === $key && ! $multi ) : ?>
@@ -678,10 +678,26 @@ class Admin {
 	 * @param array  $attrs Extra attributes.
 	 */
 	public static function card_start( $title, $text = '', array $attrs = array() ) {
-		echo '<div class="oco-card"' . Form_Renderer::attrs( $attrs ) . '>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- attrs() escapes.
+		echo '<div class="oco-card"';
+		self::print_attrs( $attrs );
+		echo '>';
 		echo '<h2 class="oco-card__title">' . esc_html( $title ) . '</h2>';
 		if ( $text ) {
 			echo '<p class="oco-card__text">' . esc_html( $text ) . '</p>';
+		}
+	}
+
+	/**
+	 * Prints HTML attributes, each escaped at the echo.
+	 *
+	 * @param array $attrs name => value (null or false skips it).
+	 */
+	public static function print_attrs( array $attrs ) {
+		foreach ( $attrs as $name => $value ) {
+			if ( null === $value || false === $value ) {
+				continue;
+			}
+			echo ' ' . esc_attr( $name ) . '="' . esc_attr( (string) $value ) . '"';
 		}
 	}
 
@@ -701,7 +717,9 @@ class Admin {
 	 * @param bool   $label_for Whether the label points at an input with the key's ID.
 	 */
 	private static function row_start( $key, $label, array $attrs = array(), $label_for = true ) {
-		echo '<div class="oco-row"' . Form_Renderer::attrs( $attrs ) . '>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- attrs() escapes.
+		echo '<div class="oco-row"';
+		self::print_attrs( $attrs );
+		echo '>';
 		if ( $label_for ) {
 			echo '<label class="oco-row__label" for="' . esc_attr( 'oco-' . $key ) . '">' . esc_html( $label ) . '</label>';
 		} else {

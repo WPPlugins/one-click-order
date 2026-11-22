@@ -32,8 +32,9 @@ class Ajax {
 	 * @return array
 	 */
 	private static function input() {
-		// phpcs:ignore WordPress.Security.NonceVerification.Missing,WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Checked per endpoint; every value is cleaned in Order_Request.
-		$input = isset( $_POST['oco'] ) && is_array( $_POST['oco'] ) ? wp_unslash( $_POST['oco'] ) : array();
+		// The nonce is checked per endpoint. Cleaned here (line breaks kept for the note field); Order_Request checks each value again.
+		// phpcs:ignore WordPress.Security.NonceVerification.Missing
+		$input = isset( $_POST['oco'] ) && is_array( $_POST['oco'] ) ? map_deep( wp_unslash( $_POST['oco'] ), 'sanitize_textarea_field' ) : array();
 		return $input;
 	}
 

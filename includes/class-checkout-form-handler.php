@@ -41,8 +41,8 @@ class Checkout_Form_Handler {
 			return;
 		}
 
-		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Every value is cleaned in Order_Request.
-		$input = wp_unslash( $_POST['oco'] );
+		// Cleaned here (line breaks kept for the note field); Order_Request checks each value again.
+		$input = map_deep( wp_unslash( $_POST['oco'] ), 'sanitize_textarea_field' );
 		$nonce = isset( $_POST['_ocononce'] ) ? sanitize_text_field( wp_unslash( $_POST['_ocononce'] ) ) : '';
 		// phpcs:enable
 

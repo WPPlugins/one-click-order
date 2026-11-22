@@ -4,7 +4,7 @@ Tags: buy now, cash on delivery, quick checkout, order form, direct checkout
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.0.3
+Stable tag: 2.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -90,6 +90,10 @@ Your settings move over automatically, old shortcodes and old Order Now links ke
 
 == Changelog ==
 
+= 2.0.4 =
+* Tested with WooCommerce 11.3 and WordPress 7.1.
+* Code clean-up: every form part is escaped where it is printed, and posted values are cleaned where they are read. Nothing changes for shoppers.
+
 = 2.0.3 =
 * More plugins tab: CartMeter, our shipping progress bar, is now on WordPress.org.
 
@@ -130,6 +134,9 @@ Your settings move over automatically, old shortcodes and old Order Now links ke
 * First release.
 
 == Upgrade Notice ==
+
+= 2.0.4 =
+Tested with WooCommerce 11.3. A code clean-up with no visible changes.
 
 = 2.0.3 =
 Adds CartMeter to the More plugins tab.

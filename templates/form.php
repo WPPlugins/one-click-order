@@ -84,8 +84,7 @@ $oneclickorder_blocked = empty( $quote['ok'] ) && ( ! empty( $quote['needs_optio
 								<div class="oco-group__price"><?php echo wp_kses_post( $oneclickorder_child->get_price_html() ); ?></div>
 							</div>
 							<?php
-							// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in Form_Renderer::stepper().
-							echo Form_Renderer::stepper( 'oco[group][' . $oneclickorder_child_id . ']', $oneclickorder_child_qty, 0, $oneclickorder_child->get_max_purchase_quantity(), $oneclickorder_child->get_name() );
+							echo wp_kses( Form_Renderer::stepper( 'oco[group][' . $oneclickorder_child_id . ']', $oneclickorder_child_qty, 0, $oneclickorder_child->get_max_purchase_quantity(), $oneclickorder_child->get_name() ), Form_Renderer::allowed_html() );
 							?>
 						</div>
 					<?php endforeach; ?>
@@ -93,8 +92,7 @@ $oneclickorder_blocked = empty( $quote['ok'] ) && ( ! empty( $quote['needs_optio
 			<?php else : ?>
 				<?php
 				if ( $product->is_type( 'variable' ) ) {
-					// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in Form_Renderer::variation_choices().
-					echo Form_Renderer::variation_choices( $product, $attributes, $form_id );
+					echo wp_kses( Form_Renderer::variation_choices( $product, $attributes, $form_id ), Form_Renderer::allowed_html() );
 				}
 				?>
 				<?php if ( ! $product->is_sold_individually() ) : ?>
@@ -102,8 +100,7 @@ $oneclickorder_blocked = empty( $quote['ok'] ) && ( ! empty( $quote['needs_optio
 						<span class="oco-qty-row__label"><?php esc_html_e( 'Quantity', 'one-click-order' ); ?></span>
 						<?php
 						$oneclickorder_max = $oneclickorder_line ? (int) $oneclickorder_line['max'] : (int) $product->get_max_purchase_quantity();
-						// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in Form_Renderer::stepper().
-						echo Form_Renderer::stepper( 'oco[qty]', $qty, 1, $oneclickorder_max, __( 'Quantity', 'one-click-order' ) );
+						echo wp_kses( Form_Renderer::stepper( 'oco[qty]', $qty, 1, $oneclickorder_max, __( 'Quantity', 'one-click-order' ) ), Form_Renderer::allowed_html() );
 						?>
 					</div>
 				<?php else : ?>
@@ -120,9 +117,9 @@ $oneclickorder_blocked = empty( $quote['ok'] ) && ( ! empty( $quote['needs_optio
 				<div class="oco-fields__grid">
 					<?php
 					$oneclickorder_country = isset( $values['country'] ) ? $values['country'] : '';
+					$oneclickorder_allowed = Form_Renderer::allowed_html();
 					foreach ( $fields as $oneclickorder_key => $oneclickorder_field ) {
-						// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in Form_Renderer::field().
-						echo Form_Renderer::field( $form_id, $oneclickorder_key, $oneclickorder_field, isset( $values[ $oneclickorder_key ] ) ? $values[ $oneclickorder_key ] : '', (string) $errors->get_error_message( $oneclickorder_key ), $oneclickorder_country );
+						echo wp_kses( Form_Renderer::field( $form_id, $oneclickorder_key, $oneclickorder_field, isset( $values[ $oneclickorder_key ] ) ? $values[ $oneclickorder_key ] : '', (string) $errors->get_error_message( $oneclickorder_key ), $oneclickorder_country ), $oneclickorder_allowed );
 					}
 					?>
 				</div>
@@ -131,8 +128,7 @@ $oneclickorder_blocked = empty( $quote['ok'] ) && ( ! empty( $quote['needs_optio
 
 		<div class="oco-shipping" data-oco-shipping>
 			<?php
-			// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in Form_Renderer::shipping_html().
-			echo Form_Renderer::shipping_html( $quote, $form_id );
+			echo wp_kses( Form_Renderer::shipping_html( $quote, $form_id ), Form_Renderer::allowed_html() );
 			?>
 		</div>
 
@@ -176,8 +172,7 @@ $oneclickorder_blocked = empty( $quote['ok'] ) && ( ! empty( $quote['needs_optio
 
 		<div class="oco-summary" data-oco-totals aria-live="polite">
 			<?php
-			// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped in Form_Renderer::totals_html().
-			echo Form_Renderer::totals_html( $quote );
+			echo wp_kses( Form_Renderer::totals_html( $quote ), Form_Renderer::allowed_html() );
 			?>
 		</div>
 
