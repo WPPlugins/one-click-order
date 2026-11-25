@@ -34,6 +34,12 @@ final class More_Plugins {
 	 */
 	public static function plugins() {
 		return array(
+			'cartbrim'        => array(
+				'name'     => 'CartBrim',
+				'what'     => __( 'Side cart', 'one-click-order' ),
+				'line'     => __( 'A cart that slides in after Add to cart. Shoppers change quantities and check out without leaving the page.', 'one-click-order' ),
+				'settings' => 'admin.php?page=cartbrim',
+			),
 			'cartmeter'       => array(
 				'name'     => 'CartMeter',
 				'what'     => __( 'Shipping progress bar', 'one-click-order' ),
