@@ -3,7 +3,7 @@
  * Plugin Name:          One Click Order
  * Plugin URI:           https://oneclickorderpro.com/one-click-order/
  * Description:          A Buy Now button that skips the cart. Shoppers fill one short form and a real WooCommerce order is created. Made for cash on delivery.
- * Version:              2.0.6
+ * Version:              2.0.7
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ONECLICKORDER_VERSION', '2.0.6' );
+define( 'ONECLICKORDER_VERSION', '2.0.7' );
 define( 'ONECLICKORDER_FILE', __FILE__ );
 define( 'ONECLICKORDER_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ONECLICKORDER_URL', plugin_dir_url( __FILE__ ) );
