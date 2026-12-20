@@ -4,7 +4,7 @@ Tags: buy now, cash on delivery, quick checkout, order form, direct checkout
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.7
+Stable tag: 2.0.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -90,6 +90,9 @@ Your settings move over automatically, old shortcodes and old Order Now links ke
 
 == Changelog ==
 
+= 2.0.8 =
+* More plugins tab: CartBond, our advance payment for cash on delivery, is now on WordPress.org. Tested with WooCommerce 11.4.
+
 = 2.0.7 =
 * More plugins tab: CartFence, our fake order blocker for cash on delivery, is now on WordPress.org.
 
@@ -143,6 +146,9 @@ Your settings move over automatically, old shortcodes and old Order Now links ke
 * First release.
 
 == Upgrade Notice ==
+
+= 2.0.8 =
+Adds CartBond to the More plugins tab.
 
 = 2.0.7 =
 Adds CartFence to the More plugins tab.
